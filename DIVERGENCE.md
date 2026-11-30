@@ -7,18 +7,18 @@
 **Attractor field:** Beta
 **Operating posture:** Steady-State Delivery Cadence
 **Observation window:** 2026-11-30
-**Observations this cycle:** 1 of 2
+**Observations this cycle:** 2 of 2
 
 ## Key Performance Indicators
 
 | Indicator | Reading | WoW | Owner |
 |---|---|---|---|
-| Worldline Divergence | 0.358780 | ▲ | Itaru Hashida |
+| Worldline Divergence | 0.358780 | ─ | Itaru Hashida |
 | Synergy Coefficient (name subject to change) | 0.97 | ─ | Hououin Kyouma |
-| Stakeholder Alignment Index | 6.2 | ▲ | Leslie Knope |
-| Ideation Throughput | 2 story points | ▲ | Chris Traeger |
-| Bandwidth Utilisation | 136% | ─ | Chris Traeger |
-| Lil Sebastian Sentiment | 5,000 candles | ▼ | Chris Traeger |
+| Stakeholder Alignment Index | 8.8 | ─ | Leslie Knope |
+| Ideation Throughput | 2 story points | ▼ | Hououin Kyouma |
+| Bandwidth Utilisation | 103% | ▲ | Itaru Hashida |
+| Lil Sebastian Sentiment | 5,000 candles | ▼ | Itaru Hashida |
 
 Ideation Throughput is this cycle's commit count with a different name on it.
 Every other row is a random number. No decisions were informed by this document.
