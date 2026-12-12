@@ -1,23 +1,23 @@
 # Divergence Meter
 
     ┌─┐┌─┐┌─┐┌─┐┌─┐┌─┐┌─┐┌─┐
-    │0││.││3││5││3││8││2││5│
+    │0││.││3││5││1││3││5││6│
     └─┘└─┘└─┘└─┘└─┘└─┘└─┘└─┘
 
 **Attractor field:** Beta
 **Operating posture:** Steady-State Delivery Cadence
-**Observation window:** 2026-12-11
-**Observations this cycle:** 2 of 2
+**Observation window:** 2026-12-12
+**Observations this cycle:** 1 of 2
 
 ## Key Performance Indicators
 
 | Indicator | Reading | WoW | Owner |
 |---|---|---|---|
-| Worldline Divergence | 0.353825 | ─ | Itaru Hashida |
-| Synergy Coefficient (name subject to change) | 0.77 | ▼ | Hououin Kyouma |
-| Stakeholder Alignment Index | 6.5 | ▼ | Chris Traeger |
-| Ideation Throughput | 2 story points | ─ | Itaru Hashida |
-| Bandwidth Utilisation | 105% | ▼ | Ron Swanson |
+| Worldline Divergence | 0.351356 | ▲ | Leslie Knope |
+| Synergy Coefficient (name subject to change) | 0.63 | ─ | Itaru Hashida |
+| Stakeholder Alignment Index | 9.8 | ▼ | Chris Traeger |
+| Ideation Throughput | 2 story points | ▼ | Jerry Gergich |
+| Bandwidth Utilisation | 111% | ▼ | Hououin Kyouma |
 | Lil Sebastian Sentiment | 5,000 candles | ▼ | Ben Wyatt |
 
 Ideation Throughput is this cycle's commit count with a different name on it.
