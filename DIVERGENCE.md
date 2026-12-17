@@ -7,17 +7,17 @@
 **Attractor field:** Alpha
 **Operating posture:** Hypergrowth Operating Posture
 **Observation window:** 2026-12-17
-**Observations this cycle:** 2 of 7
+**Observations this cycle:** 3 of 7
 
 ## Key Performance Indicators
 
 | Indicator | Reading | WoW | Owner |
 |---|---|---|---|
-| Worldline Divergence | 0.356217 | ▲ | Leslie Knope |
-| Synergy Coefficient (name subject to change) | 0.62 | ▼ | Ron Swanson |
-| Stakeholder Alignment Index | 1.9 | ▲ | Makise Kurisu |
-| Ideation Throughput | 7 story points | ─ | Ben Wyatt |
-| Bandwidth Utilisation | 85% | ▼ | Itaru Hashida |
+| Worldline Divergence | 0.356217 | ─ | Ron Swanson |
+| Synergy Coefficient (name subject to change) | 0.98 | ▲ | Leslie Knope |
+| Stakeholder Alignment Index | 4.4 | ▼ | Itaru Hashida |
+| Ideation Throughput | 7 story points | ▼ | Makise Kurisu |
+| Bandwidth Utilisation | 80% | ─ | Itaru Hashida |
 | Lil Sebastian Sentiment | 5,000 candles | ─ | Ben Wyatt |
 
 Ideation Throughput is this cycle's commit count with a different name on it.
