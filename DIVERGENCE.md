@@ -1,24 +1,24 @@
 # Divergence Meter
 
     ┌─┐┌─┐┌─┐┌─┐┌─┐┌─┐┌─┐┌─┐
-    │0││.││3││7││2││4││8││6│
+    │0││.││3││9││3││3││4││7│
     └─┘└─┘└─┘└─┘└─┘└─┘└─┘└─┘
 
 **Attractor field:** Alpha
 **Operating posture:** Hypergrowth Operating Posture
-**Observation window:** 2026-12-20
-**Observations this cycle:** 6 of 6
+**Observation window:** 2026-12-21
+**Observations this cycle:** 1 of 14
 
 ## Key Performance Indicators
 
 | Indicator | Reading | WoW | Owner |
 |---|---|---|---|
-| Worldline Divergence | 0.372486 | ─ | Chris Traeger |
-| Synergy Coefficient (name subject to change) | 0.68 | ▼ | Chris Traeger |
-| Stakeholder Alignment Index | 6.3 | ▲ | Chris Traeger |
-| Ideation Throughput | 6 story points | ▼ | Ron Swanson |
-| Bandwidth Utilisation | 139% | ▼ | Jerry Gergich |
-| Lil Sebastian Sentiment | 5,000 candles | ▼ | Itaru Hashida |
+| Worldline Divergence | 0.393347 | ─ | Hououin Kyouma |
+| Synergy Coefficient (name subject to change) | 0.62 | ▼ | Itaru Hashida |
+| Stakeholder Alignment Index | 4.2 | ─ | Makise Kurisu |
+| Ideation Throughput | 14 story points | ▼ | Jerry Gergich |
+| Bandwidth Utilisation | 92% | ▲ | Chris Traeger |
+| Lil Sebastian Sentiment | 5,000 candles | ▼ | Jerry Gergich |
 
 Ideation Throughput is this cycle's commit count with a different name on it.
 Every other row is a random number. No decisions were informed by this document.
