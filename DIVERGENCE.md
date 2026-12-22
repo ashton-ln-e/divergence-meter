@@ -7,18 +7,18 @@
 **Attractor field:** Alpha
 **Operating posture:** Hypergrowth Operating Posture
 **Observation window:** 2026-12-22
-**Observations this cycle:** 4 of 5
+**Observations this cycle:** 5 of 5
 
 ## Key Performance Indicators
 
 | Indicator | Reading | WoW | Owner |
 |---|---|---|---|
-| Worldline Divergence | 0.388818 | ▼ | Jerry Gergich |
-| Synergy Coefficient (name subject to change) | 0.98 | ─ | Ron Swanson |
-| Stakeholder Alignment Index | 9.5 | ─ | Ron Swanson |
-| Ideation Throughput | 5 story points | ▲ | Chris Traeger |
-| Bandwidth Utilisation | 137% | ▲ | Hououin Kyouma |
-| Lil Sebastian Sentiment | 5,000 candles | ▼ | Itaru Hashida |
+| Worldline Divergence | 0.388818 | ▼ | Ben Wyatt |
+| Synergy Coefficient (name subject to change) | 0.72 | ─ | Itaru Hashida |
+| Stakeholder Alignment Index | 1.6 | ▲ | Chris Traeger |
+| Ideation Throughput | 5 story points | ▲ | Leslie Knope |
+| Bandwidth Utilisation | 129% | ▲ | Itaru Hashida |
+| Lil Sebastian Sentiment | 5,000 candles | ─ | Chris Traeger |
 
 Ideation Throughput is this cycle's commit count with a different name on it.
 Every other row is a random number. No decisions were informed by this document.
