@@ -7,18 +7,18 @@
 **Attractor field:** Beta
 **Operating posture:** Steady-State Delivery Cadence
 **Observation window:** 2026-12-31
-**Observations this cycle:** 2 of 5
+**Observations this cycle:** 3 of 5
 
 ## Key Performance Indicators
 
 | Indicator | Reading | WoW | Owner |
 |---|---|---|---|
-| Worldline Divergence | 0.411217 | ─ | Ben Wyatt |
-| Synergy Coefficient (name subject to change) | 0.89 | ▲ | Chris Traeger |
-| Stakeholder Alignment Index | 6.9 | ─ | Jerry Gergich |
-| Ideation Throughput | 5 story points | ─ | Ron Swanson |
-| Bandwidth Utilisation | 97% | ─ | Ben Wyatt |
-| Lil Sebastian Sentiment | 5,000 candles | ▼ | Leslie Knope |
+| Worldline Divergence | 0.411217 | ▲ | Hououin Kyouma |
+| Synergy Coefficient (name subject to change) | 0.77 | ▲ | Hououin Kyouma |
+| Stakeholder Alignment Index | 9.1 | ─ | Ben Wyatt |
+| Ideation Throughput | 5 story points | ─ | Chris Traeger |
+| Bandwidth Utilisation | 99% | ▲ | Ben Wyatt |
+| Lil Sebastian Sentiment | 5,000 candles | ─ | Hououin Kyouma |
 
 Ideation Throughput is this cycle's commit count with a different name on it.
 Every other row is a random number. No decisions were informed by this document.
